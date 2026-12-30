@@ -2,6 +2,7 @@
   --fundo: #0f1117;
   --texto: #e6e8ee;
   --texto-suave: #9aa1b1;
+  --cartao: #1a1d27;
 }
 body {
   margin: 0;
@@ -16,4 +17,10 @@ header {
 }
 header p {
   color: var(--texto-suave);
+}
+section {
+  background-color: var(--cartao);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
 }
